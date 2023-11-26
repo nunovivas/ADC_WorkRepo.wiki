@@ -36,11 +36,24 @@ Caso não esteja na branch desejada...
 3. Git branch switch _nome da branch desejada_: Com esse comando o utilizador pode trocar pra branch que deseja
 
 4. Utilizar os seguintes comandos para adicionar e atualizar o branch:
+   
    i. Git add *
+
    ii. Git commit -m " _texto_ "
+   
    iii. Gitpush
 
 5. Pull Request: Cria-se um pull request para adicionar as funcionalidades ao branch desejado, *não esquecer de aceitar na plataforma*.
+
+
+## Documentação
+   Já nesta seção, vamos designar para a explicação da parte mais documental do trabalho, como o sphinx e a Wiki, a qual estamos trabalhando nesse exato momento.
+
+### Wiki
+   Uma wiki é uma plataforma colaborativa online que permite que usuários contribuam, editem e organizem conteúdo de forma coletiva. Ela serve como uma base de conhecimento dinâmica, onde informações podem ser facilmente atualizadas e compartilhadas, promovendo a colaboração e a criação de recursos acessíveis a um grupo específico ou ao público em geral. Utilizada em nosso trabalho, como forma de explicar o escopo desse projeto.
+
+### Sphinx
+   Sphinx, é uma ferramenta de documentação de código-fonte. A Sphinx permite que desenvolvedores criem documentação clara e legível a partir do código-fonte, facilitando a geração de documentação técnica para projetos de software. Ela suporta várias linguagens de programação, incluindo Python, C++, JavaScript, entre outras.
 
 
 
