@@ -35,7 +35,15 @@ Caso não esteja na branch desejada...
 
 3. Git branch switch _nome da branch desejada_: Com esse comando o utilizador pode trocar pra branch que deseja
 
-4. 
+4. Utilizar os seguintes comandos para adicionar e atualizar o branch:
+   i. Git add *
+   ii. Git commit -m " _texto_ "
+   iii. Gitpush
+
+5. Pull Request: Cria-se um pull request para adicionar as funcionalidades ao branch desejado, *não esquecer de aceitar na plataforma*.
+
+
+
 
 
 
