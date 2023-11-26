@@ -27,4 +27,19 @@
 
 ### Comandos Do Git
 
+1. Git branch -c _nome da branch_ : Este comando serve para criar a branch, que nada mais é do que uma area de trabalho que não seja a principal, por mais que esteja atrelada a ela, onde o individuo pode fazer alterações, sem afetar o espaço principal. Posteriormente, o a pessoa responsavel deve fazer um pull request para o main e assim alinhar as informações modificadas.
+
+2. Git branch: Para verificar se a pessoa está realmente trabalhando na branch que deseja
+
+Caso não esteja na branch desejada...
+
+3. Git branch switch _nome da branch desejada_: Com esse comando o utilizador pode trocar pra branch que deseja
+
+4. 
+
+
+
+
+
+
    
